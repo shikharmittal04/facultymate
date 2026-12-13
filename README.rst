@@ -2,13 +2,16 @@
    :alt: FacultyMate logo
    :align: center
 
-# FacultyMate
+FacultyMate
+===========
 
-## Why do you need `FacultyMate`?
+Why do you need `FacultyMate`?
+------------------------------
 
 Have you felt that you are spending too much time on administrative tasks like updating attendance on SLCM, sending emails to parents and mentors, and reminding students about pending documents? `FacultyMate` is a tool designed to automate these tasks, allowing you to focus more on teaching and research.
 
-## Installation
+Installation
+------------
 
 1. Download the installer from [FacultyMate](https://github.com/shikharmittal04/facultymate/releases/latest/download/FacultyMate-Setup.exe).
 2. Run the setup by double clicking the .exe file as usual.
@@ -16,7 +19,8 @@ Have you felt that you are spending too much time on administrative tasks like u
 4. Once installed, open FacultyMate, go to Licence & About, and copy the Machine ID (e.g. ETXR-ZHX5-VRUW-ZEL6). Send this Machine ID to Shikhar Mittal.
 5. Shikhar will reply with the license key. Paste the key and click Activate.
 
-## Usage
+Usage
+-----
 
 Currently, there are two modes of operation: ``Teacher mode`` and ``Mentor mode``. You can switch between the two modes from the left-hand side panel. In the Teacher mode you can do the following:
 
@@ -31,7 +35,8 @@ In Mentor mode,
 2. *Send pending-documents email* to mentees about any pending registration-related documents. Here again, a excel sheet would be available to you from the dean. The excel sheet will have the following column headers "Application Number", "Candidate Name", "Course Name", "Roll Number", and "Remarks". The Remarks column will have the details of the pending documents. 
 
 
-## License
+License
+-------
 
 `FacultyMate`: proprietary software. © 2026 Shikhar Mittal. All rights reserved.
 The installer may be downloaded freely, but using `FacultyMate` requires a valid licence key purchased from the author, or a trial key the author has issued. Each key is for one computer.
