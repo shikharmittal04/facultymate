@@ -1,7 +1,7 @@
 {
   "latest_version": "1.2.0",
-  "installer_url": "FacultyMate-Setup-1.2.0.exe",
-  "sha256": "2887976e3e126dfb3c7c45edbd5bf925d0b588c5d8b78bda070d1646ff50896d",
+  "installer_url": "https://github.com/shikharmittal04/facultymate/releases/latest/download/FacultyMate-Setup.exe",
+  "sha256": "5e142a9250cd5399a5d8147ddd771bd39559cf0be0473502faef836e43d14c17",
   "notes": "",
   "mandatory": false
 }
