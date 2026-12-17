@@ -60,7 +60,7 @@ Privacy & Data
 
 ``FacultyMate`` is an independent tool made by a faculty member. It is not an official MAHE or MIT product.
 
-**What ``FacultyMate`` handles**
+**What FacultyMate handles**
 
 - *Your SLCM sign-in.* You sign in yourself, in the browser window ``FacultyMate`` opens. ``FacultyMate`` never sees or stores your password. Like any browser, that window remembers that you are signed in.
 - *Your email.* Emails go through the Outlook app on your computer, from your own account. ``FacultyMate`` never asks for an email password.
@@ -79,7 +79,7 @@ Everything below is kept in your Windows profile, in the folder `%APPDATA%\Facul
 
 ``FacultyMate`` never changes your Excel sheets; it only reads them.
 
-**When ``FacultyMate`` uses the internet**
+**When FacultyMate uses the internet**
 
 - *SLCM*, to post attendance or read your mentees' attendance: the same pages you use by hand.
 - *Outlook*, which sends your emails through your institute account as usual.
