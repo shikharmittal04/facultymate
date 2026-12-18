@@ -5,10 +5,13 @@
 FacultyMate
 ===========
 
+.. note::
+   Throughout this note, "IW" means "Institute Website" which is used here as a generic term to refer to the server/website where you would usually update the attendance in your institute.
+
 Why do you need ``FacultyMate``?
 --------------------------------
 
-Have you felt that you are spending too much time on administrative tasks like updating attendance on SLCM, sending emails to parents and mentors, and reminding students about pending documents? ``FacultyMate`` is a tool designed to automate these tasks, allowing you to focus more on teaching and research.
+Have you felt that you are spending too much time on administrative tasks like updating attendance from your Excel sheet to IW, sending emails to parents and mentors, and reminding students about pending documents? ``FacultyMate`` is a tool designed to automate these tasks, allowing you to focus more on teaching and research.
 
 Installation
 ------------
@@ -24,9 +27,9 @@ Usage
 
 Currently, there are two modes of operation: ``Teacher mode`` and ``Mentor mode``. You can switch between the two modes from the top-right. In the teacher mode you can do the following:
 
-1. *Post attendance to SLCM* from your own Excel sheet. An Excel sheet template is available from the software itself. Remember that column E should have registration number and column F should have student names. Class dates should start from column G. Create copies of each tab in this sheet for each of your sections. Rename the tabs to the section names. 
+1. *Post attendance to a server* from your own Excel sheet. An Excel sheet template is available from the software itself. Remember that column E should have registration number and column F should have student names. Class dates should start from column G. Create copies of each tab in this sheet for each of your sections. Rename the tabs to the section names. 
 
-2. *Send low-attendance emails* to mentors of the students from your own class Excel sheet. At the end of the course, you will need to send emails to faculty members whose mentees have attendance below 75%. For this you should have an excel sheet having all the details of **all** the MIT students. The sheet should have the following column headers "Applicant Name", "Application Number", "Roll Number", "Learner Id", "Learning Program Plan Offered", "Fee Applicable Category", "Day of Birthdate", "Gender", "Email", "Phone", "City (Correspondence)", "District (Correspondence)", "State (Correspondence)", "Full Name", "Relationship Type", "Email", "Mobile Phone", "Section", "Mentor", and "Section Coordinator".
+2. *Send low-attendance emails* to mentors of the students from your own class Excel sheet. At the end of the course, you will need to send emails to faculty members whose mentees have attendance below 75%. For this you should have an Excel sheet having all the details of **all** the students. The sheet should have the following column headers "Applicant Name", "Application Number", "Roll Number", "Learner Id", "Learning Program Plan Offered", "Fee Applicable Category", "Day of Birthdate", "Gender", "Email", "Phone", "City (Correspondence)", "District (Correspondence)", "State (Correspondence)", "Full Name", "Relationship Type", "Email", "Mobile Phone", "Section", "Mentor", and "Section Coordinator".
 
 In mentor mode, 
 
@@ -44,9 +47,9 @@ Terms & Conditions
 
 2. Restrictions: You may not resell, redistribute, modify, decompile or reverse-engineer the software, or share activation keys.
 
-3. Independent software: ``FacultyMate`` is an independent tool made by a faculty member. It is not an official product of MAHE or Manipal Institute of Technology, and is not endorsed by them.
+3. Independent software: ``FacultyMate`` is an independent tool made by a faculty member. It is not an official product of your institute, and is not endorsed by them.
 
-4. No warranty: The software is provided "as is", without warranty. The author is not liable for any loss arising from its use, including errors in data entered into SLCM or emails sent. Users remain responsible for checking what they submit and send.
+4. No warranty: The software is provided "as is", without warranty. The author is not liable for any loss arising from its use, including errors in data entered into IW or emails sent. Users remain responsible for checking what they submit and send.
 
 5. Your data: ``FacultyMate`` runs on your computer and sends no personal or student data to the author. How it handles data is described in the Privacy & Data section below.
 
@@ -58,13 +61,13 @@ Privacy & Data
 
 ``FacultyMate`` runs entirely on your own computer. It never sends your passwords, your students' data or any information about how you use it to the developer or to anyone else.
 
-``FacultyMate`` is an independent tool made by a faculty member. It is not an official MAHE or MIT product.
+``FacultyMate`` is an independent tool made by a faculty member. It is not an official institute product.
 
 **What FacultyMate handles**
 
-- *Your SLCM sign-in.* You sign in yourself, in the browser window ``FacultyMate`` opens. ``FacultyMate`` never sees or stores your password. Like any browser, that window remembers that you are signed in.
+- *Your IW sign-in.* You sign in yourself, in the browser window ``FacultyMate`` opens. ``FacultyMate`` never sees or stores your password. Like any browser, that window remembers that you are signed in.
 - *Your email.* Emails go through the Outlook app on your computer, from your own account. ``FacultyMate`` never asks for an email password.
-- *Student data.* Names, registration and application numbers, attendance, email addresses, parents' names and emails, and pending documents. It is read from the Excel sheets you choose, and from SLCM when a task needs it, and is used only for the task you start.
+- *Student data.* Names, registration and application numbers, attendance, email addresses, parents' names and emails, and pending documents. It is read from the Excel sheets you choose, and from IW when a task needs it, and is used only for the task you start.
 - *Your activation key.* It is checked on your computer; nothing is sent anywhere to activate it.
 
 **What is kept on your computer**
@@ -73,17 +76,17 @@ Everything below is kept in your Windows profile, in the folder `%APPDATA%\Facul
 
 - *Settings*: where your Excel sheets are, column choices, email wording and your signature.
 - *Your activation key*.
-- The browser's signed-in SLCM session.
+- The browser's signed-in IW session.
 - *Reports and logs* of each run, which list student names and what was done.
-- *Diagnostics*, saved only when something goes wrong on SLCM: a screenshot and details of that page, which may show student names.
+- *Diagnostics*, saved only when something goes wrong on IW: a screenshot and details of that page, which may show student names.
 
 ``FacultyMate`` never changes your Excel sheets; it only reads them.
 
 **When FacultyMate uses the internet**
 
-- *SLCM*, to post attendance or read your mentees' attendance: the same pages you use by hand.
+- *IW*, to post attendance or read your mentees' attendance: the same pages you use by hand.
 - *Outlook*, which sends your emails through your institute account as usual.
-- *Update check.* ``FacultyMate`` reads a small file on its GitHub releases page to see whether there is a new version, or updated instructions for finding things on SLCM's pages. It downloads a new installer only if you choose to update. Nothing about you is sent. You can turn this off in Settings, under Updates.
+- *Update check.* ``FacultyMate`` reads a small file on its GitHub releases page to see whether there is a new version, or updated instructions for finding things on IW's pages. It downloads a new installer only if you choose to update. Nothing about you is sent. You can turn this off in Settings, under Updates.
 
 Nothing else. There is no telemetry, analytics or crash reporting, and no data is shared or sold.
 
@@ -97,7 +100,7 @@ The student and parent data belongs to the institute, and you remain responsible
 
 **Removing your data**
 
-Settings, "Forget SLCM sign-in" removes the saved SLCM sign-in. Uninstalling ``FacultyMate`` removes the program; to remove everything else, also delete the `%APPDATA%\FacultyMate` folder. Nothing is held anywhere else, so there is nothing else to delete.
+Settings, "Forget IW sign-in" removes the saved IW sign-in. Uninstalling ``FacultyMate`` removes the program; to remove everything else, also delete the `%APPDATA%\FacultyMate` folder. Nothing is held anywhere else, so there is nothing else to delete.
 
 **Questions and changes**
 
