@@ -19,23 +19,25 @@ Installation
 1. Download the installer from `FacultyMate <https://github.com/shikharmittal04/facultymate/releases/latest/download/FacultyMate-Setup.exe>`_.
 2. Run the setup by double clicking the .exe file as usual.
 3. You will get a windows warning which you can ignore. Click on "More info" and then "Run anyway".
-4. Once installed, open ``FacultyMate``, go to the 🔑 Key page, and copy the Machine ID (e.g. ETXR-ZHX5-VRUW-ZEL6). Send this Machine ID to Shikhar Mittal.
-5. Shikhar will reply with the activation key. Paste the key and click Activate.
+4. Once installed, open ``FacultyMate``, go to the 🔑 Key page, and copy the Machine ID (e.g. ETXR-ZHX5-VRUW-ZEL6) and send to the developer.
+5. The developer will reply with the activation key. Paste the key and click Activate.
+
+.. Fill the `form <https://forms.gle/uS7B25pbFjoHyHYG9>`_.
 
 Usage
 -----
 
 Currently, there are two modes of operation: ``Teacher mode`` and ``Mentor mode``. You can switch between the two modes from the top-right. In the teacher mode you can do the following:
 
-1. *Post attendance to a server* from your own Excel sheet. An Excel sheet template is available from the software itself. Remember that column E should have registration number and column F should have student names. Class dates should start from column G. Create copies of each tab in this sheet for each of your sections. Rename the tabs to the section names. 
+1. *Post attendance to a server* from your own Excel sheet. An Excel sheet template is available from the software itself. Remember that column E should have registration/roll number and column F should have student names. Class dates should start from column G. Create copies of each tab in this sheet for each of your sections. Rename the tabs to the section names. 
 
-2. *Send low-attendance emails* to mentors of the students from your own class Excel sheet. At the end of the course, you will need to send emails to faculty members whose mentees have attendance below 75%. For this you should have an Excel sheet having all the details of **all** the students. The sheet should have the following column headers "Applicant Name", "Application Number", "Roll Number", "Learner Id", "Learning Program Plan Offered", "Fee Applicable Category", "Day of Birthdate", "Gender", "Email", "Phone", "City (Correspondence)", "District (Correspondence)", "State (Correspondence)", "Full Name", "Relationship Type", "Email", "Mobile Phone", "Section", "Mentor", and "Section Coordinator".
+2. *Send low-attendance emails* to mentors of the students from your own class Excel sheet. At the end of the course, you will need to send emails to faculty members whose mentees have attendance below 75%. For this you should have an Excel sheet having all the details of **all** the students. The sheet should have the following columns: student name, application/roll Number, email, parent name, parent email, and mentor.
 
 In mentor mode, 
 
-1. *Send low-attendance emails* to parents if their ward's attendance in one or more subjects is below 75%. An Excel sheet template is available from the software itself. It should have the following column headers "Application Number", "Student Name", "Learner Email", "Parent Name", and "Parent Email".
+1. *Send low-attendance emails* to parents if their ward's attendance in one or more subjects is below 75%. An Excel sheet template is available from the software itself. It should have the following columns: student name, email, parent name, and parent email.
 
-2. *Send pending-documents email* to mentees about any pending registration-related documents. The Excel sheet would be available to you from the dean. The excel sheet will have the following column headers "Application Number", "Candidate Name", "Course Name", "Roll Number", and "Remarks". The Remarks column will have the details of the pending documents. A blank Remarks cell or 'Documentation complete' means nothing is pending.
+2. *Send pending-documents email* to mentees about any pending registration-related documents. The Excel sheet would be available to you from the dean. The Excel sheet will have the following column headers: student name, application/roll number, and "Remarks". The Remarks column will have the details of the pending documents. A blank Remarks cell or 'Documentation complete' means nothing is pending.
 
 
 Terms & Conditions
@@ -47,11 +49,11 @@ Terms & Conditions
 
 2. Restrictions: You may not resell, redistribute, modify, decompile or reverse-engineer the software, or share activation keys.
 
-3. Independent software: ``FacultyMate`` is an independent tool made by a faculty member. It is not an official product of your institute, and is not endorsed by them.
+3. Independent software: ``FacultyMate`` is an independent tool made by Shikhar Mittal. It is not an official product of your institute, and is not endorsed by them.
 
 4. No warranty: The software is provided "as is", without warranty. The author is not liable for any loss arising from its use, including errors in data entered into IW or emails sent. Users remain responsible for checking what they submit and send.
 
-5. Your data: ``FacultyMate`` runs on your computer and sends no personal or student data to the author. How it handles data is described in the Privacy & Data section below.
+5. Your data: ``FacultyMate`` runs on your computer and sends no personal or student data to the author. How it handles data is described in the Privacy & Data note.
 
 Contact: drshikharmittal04@gmail.com
 
@@ -61,7 +63,7 @@ Privacy & Data
 
 ``FacultyMate`` runs entirely on your own computer. It never sends your passwords, your students' data or any information about how you use it to the developer or to anyone else.
 
-``FacultyMate`` is an independent tool made by a faculty member. It is not an official institute product.
+``FacultyMate`` is an independent tool made by Shikhar Mittal. It is not an official institute product.
 
 **What FacultyMate handles**
 
@@ -72,7 +74,7 @@ Privacy & Data
 
 **What is kept on your computer**
 
-Everything below is kept in your Windows profile, in the folder `%APPDATA%\FacultyMate`:
+Everything below is kept in your Windows profile, in the folder ``C:\Users\<username>\AppData\Roaming\FacultyMate``:
 
 - *Settings*: where your Excel sheets are, column choices, email wording and your signature.
 - *Your activation key*.
@@ -100,7 +102,7 @@ The student and parent data belongs to the institute, and you remain responsible
 
 **Removing your data**
 
-Settings, "Forget IW sign-in" removes the saved IW sign-in. Uninstalling ``FacultyMate`` removes the program; to remove everything else, also delete the `%APPDATA%\FacultyMate` folder. Nothing is held anywhere else, so there is nothing else to delete.
+In Settings, "Forget IW sign-in" removes the saved IW sign-in. Uninstalling ``FacultyMate`` removes the program; to remove everything else, also delete the ``C:\Users\<username>\AppData\Roaming\FacultyMate`` folder. Nothing is held anywhere else.
 
 **Questions and changes**
 
